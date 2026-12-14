@@ -1,0 +1,25 @@
+CONTROLE DE ENCOMENDAS - EDIFÍCIO REAL PLAZA
+Versão 6 - protocolo fotográfico e armazenamento local ampliado.
+
+RECURSOS:
+- Cadastro de unidade, destinatário, funcionário, empresa, entregador e quantidade de volumes.
+- Captura repetida de fotos e seleção de várias imagens da galeria.
+- Protocolo sequencial RP-AAAA-00001.
+- Comprovante fotográfico em imagem para compartilhamento pelo menu do Android.
+- Destinatários WhatsApp configurados: 41998972059 e 41999680694.
+- Histórico, baixa de retirada, CSV e backup/restauração JSON.
+- IndexedDB para armazenar registros e fotografias localmente.
+- PWA com suporte offline após primeiro acesso.
+
+PUBLICAÇÃO:
+1. Extraia o ZIP.
+2. Envie o conteúdo da pasta real_plaza_pwa para a hospedagem HTTPS já utilizada.
+3. Abra o mesmo endereço no Chrome do Motorola.
+4. Atualize/recarregue o aplicativo; se necessário, feche e abra novamente.
+5. Faça um backup antes de limpar dados do Chrome ou trocar de aparelho.
+
+WHATSAPP:
+O Android abre a folha de compartilhamento para selecionar WhatsApp e os destinatários. Se o WhatsApp não permitir selecionar os dois contatos na mesma partilha, compartilhe novamente para o segundo número. O aplicativo não envia mensagens silenciosamente nem confirma entrega automática.
+
+DADOS:
+Os dados ficam somente no armazenamento local do aparelho e não sincronizam entre celulares. IndexedDB oferece mais espaço que localStorage, mas o espaço depende do navegador/aparelho.
