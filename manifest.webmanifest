@@ -1,15 +1,15 @@
 {
   "id": "./",
-  "name": "Controle de Encomendas - Edifício Real Plaza",
-  "short_name": "Encomendas Real Plaza",
-  "description": "Controle local de recebimento e retirada de encomendas do Edifício Real Plaza.",
+  "name": "Real Plaza | Encomendas",
+  "short_name": "Real Plaza",
+  "description": "Controle de recebimento e retirada de encomendas do Edifício Real Plaza.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f2f6f4",
-  "theme_color": "#173e36",
+  "background_color": "#f3f6fb",
+  "theme_color": "#142b4a",
   "icons": [
     {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
     {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}

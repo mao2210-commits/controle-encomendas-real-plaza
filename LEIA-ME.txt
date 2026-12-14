@@ -1,25 +1,24 @@
-CONTROLE DE ENCOMENDAS - EDIFÍCIO REAL PLAZA
-Versão 6 - protocolo fotográfico e armazenamento local ampliado.
+CONTROLE DE ENCOMENDAS — EDIFÍCIO REAL PLAZA
 
-RECURSOS:
-- Cadastro de unidade, destinatário, funcionário, empresa, entregador e quantidade de volumes.
-- Captura repetida de fotos e seleção de várias imagens da galeria.
-- Protocolo sequencial RP-AAAA-00001.
-- Comprovante fotográfico em imagem para compartilhamento pelo menu do Android.
-- Destinatários WhatsApp configurados: 41998972059 e 41999680694.
-- Histórico, baixa de retirada, CSV e backup/restauração JSON.
-- IndexedDB para armazenar registros e fotografias localmente.
-- PWA com suporte offline após primeiro acesso.
+IDENTIDADE VISUAL
+- Azul-marinho e laranja, para diferenciar este aplicativo de outros sistemas.
+- Ícone próprio de caixa de encomenda.
 
-PUBLICAÇÃO:
-1. Extraia o ZIP.
-2. Envie o conteúdo da pasta real_plaza_pwa para a hospedagem HTTPS já utilizada.
-3. Abra o mesmo endereço no Chrome do Motorola.
-4. Atualize/recarregue o aplicativo; se necessário, feche e abra novamente.
-5. Faça um backup antes de limpar dados do Chrome ou trocar de aparelho.
+PUBLICAÇÃO NO GITHUB PAGES
+Envie os arquivos desta pasta para a raiz do repositório, substituindo os arquivos antigos:
+- index.html
+- manifest.webmanifest
+- sw.js
+- pasta icons (com icon-192.png e icon-512.png)
 
-WHATSAPP:
-O Android abre a folha de compartilhamento para selecionar WhatsApp e os destinatários. Se o WhatsApp não permitir selecionar os dois contatos na mesma partilha, compartilhe novamente para o segundo número. O aplicativo não envia mensagens silenciosamente nem confirma entrega automática.
+AVISO PELO WHATSAPP
+Depois de registrar uma encomenda, use o compartilhamento do comprovante e selecione o grupo "Encomendas – Edifício Real Plaza".
+O Android/WhatsApp exige que o funcionário confirme o compartilhamento. O aplicativo não envia mensagens silenciosamente.
 
-DADOS:
-Os dados ficam somente no armazenamento local do aparelho e não sincronizam entre celulares. IndexedDB oferece mais espaço que localStorage, mas o espaço depende do navegador/aparelho.
+Para usar um grupo:
+1. Crie no WhatsApp o grupo "Encomendas – Edifício Real Plaza".
+2. Adicione os dois números da portaria.
+3. No aplicativo, ao compartilhar o comprovante, escolha esse grupo na lista de conversas.
+
+DADOS E BACKUP
+Os registros continuam salvos localmente no aparelho da portaria. Faça backups frequentes; o GitHub Pages hospeda os arquivos do aplicativo, mas não sincroniza os registros.
